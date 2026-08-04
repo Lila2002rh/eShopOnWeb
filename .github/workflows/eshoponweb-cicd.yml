@@ -10,7 +10,7 @@ env:
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 3b225d08-8f66-4d46-a803-7d1aefdb37a9
   WEBAPP-NAME: eshoponweb-webapp63955360
-
+//changes
 
 jobs:
   #Build, test and publish .net web project in repository
